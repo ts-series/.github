@@ -1,6 +1,6 @@
 # TS Series
 
-TS Series is a collection of small, focused TypeScript libraries and command-line tools for building websites and web applications. The libraries cover both the server and the browser, keep their dependencies to a minimum and follow a consistent design, so they can be combined freely or used on their own.
+TS Series is a collection of small, focused TypeScript libraries and command-line tools. The libraries cover both the server and the browser, keep their dependencies to a minimum and follow a consistent design, so they can be combined freely or used on their own.
 
 
 ## Libraries
