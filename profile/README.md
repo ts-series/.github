@@ -1,25 +1,20 @@
 # TS Series
 
-TS Series is a collection of small, focused TypeScript libraries and command-line tools. The libraries cover both the server and the browser, keep their dependencies to a minimum and follow a consistent design, so they can be combined freely or used on their own.
+TS Series is a collection of small, focused TypeScript libraries and command-line tools.
+
+All code is written in modern JavaScript with static types, using native ES modules exclusively and no compatibility layers for older environments.
 
 
 ## Libraries
 
-Every library is published to the official npm registry under the `@ts-series` scope, for instance:
+Most of the libraries are designed to be platform-independent, keep their dependencies to a minimum, and follow a consistent design, so they can be combined freely or used on their own.
 
-```bash
-pnpm install @ts-series/lite-client
-```
-
-All code is written in modern JavaScript with static types, using native ES modules exclusively and no compatibility layers for older environments.
-
-### Server and CLI
+### Server
 
 | Library | Description |
 | ------- | ----------- |
 | [factories](https://github.com/ts-series/factories) | Declarative composition and generation of static HTML on the server |
 | [lite-client](https://github.com/ts-series/lite-client) | Driver-agnostic SQLite ORM with type-safe queries that stay close to SQL |
-| [smake](https://github.com/ts-series/smake) | CLI tool that generates SQLite databases and the matching LiteClient ORM classes |
 | [app-server](https://github.com/ts-series/app-server) | Hono extension for easier routing, partial loading and serving TS client modules without a build step |
 
 ### Browser
@@ -38,9 +33,30 @@ All code is written in modern JavaScript with static types, using native ES modu
 | [hashing](https://github.com/ts-series/hashing) | Fast, allocation-free MurmurHash3 implementation |
 
 
-## Runtime
+## Tools
+
+| Tool | Package | Description |
+| ---- | ------- | ----------- |
+| sgen | [settings](https://github.com/ts-series/settings) | Generates typed code from YAML settings and translations |
+| smake | [smake](https://github.com/ts-series/smake) | Generates SQLite databases and the matching LiteClient ORM classes |
+
+
+## Installation
+
+Every package is published to the official npm registry under the `@ts-series` scope, for instance:
+
+```bash
+pnpm install @ts-series/lite-client
+```
+
+### Runtime
 
 TS Series supports Node.js only, with every package distributed through npm. Earlier versions targeted Deno and remain on JSR, but they are no longer updated since the official development of Deno has been discontinued. Committing to a single runtime and registry keeps the release pipelines simple.
+
+
+## Licensing
+
+All software is dual licensed and available under both 0BSD and Apache License 2.0. Contributions fall under the same terms, including a patent license, as described in [CONTRIBUTING.md](https://github.com/ts-series/.github/blob/main/CONTRIBUTING.md).
 
 
 ## Security
@@ -58,12 +74,7 @@ Only the latest release of each library receives security fixes.
 
 ## Development in the Age of AI
 
-Within TS Series, large language models serve as auxiliary tools rather than replacements for software engineering. Operating purely on probabilities, they lack the comprehension and creative judgment needed to devise clean, original solutions. Consequently, design and implementation remain human work, with AI limited to code discussions, general assistance and documentation updates.
-
-
-## Licensing
-
-All software is dual licensed and available under both 0BSD and Apache License 2.0. Contributions fall under the same terms, including a patent license, as described in [CONTRIBUTING.md](https://github.com/ts-series/.github/blob/main/CONTRIBUTING.md).
+Within TS Series, large language models serve as auxiliary tools rather than replacements for software engineering. Operating purely on probabilities, LLMs lack the comprehension and creative judgment needed to devise clean, original solutions. Consequently, design and implementation remain human work, with AI limited to code discussions, general assistance and documentation updates.
 
 
 ## Joining TS Series
