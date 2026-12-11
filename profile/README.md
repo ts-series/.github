@@ -38,7 +38,7 @@ Most of the libraries are designed to be platform-independent, keep their depend
 | Tool | Package | Description |
 | ---- | ------- | ----------- |
 | sgen | [settings](https://github.com/ts-series/settings) | Generates typed code from YAML settings and translations |
-| smake | [smake](https://github.com/ts-series/smake) | Generates SQLite databases and the matching LiteClient ORM classes |
+| smake | [smake](https://github.com/ts-series/smake) | Builds SQLite databases and the matching LiteClient ORM classes from source files |
 
 
 ## Installation
